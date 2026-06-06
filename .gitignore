@@ -1,9 +1,6 @@
 # Dataset
 dataset/
 
-# Model dosyaları
-saved_model/
-
 # Python
 __pycache__/
 *.py[cod]
